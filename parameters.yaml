@@ -1,0 +1,11 @@
+flappybirdv0:
+  env_id: FlappyBird-v0
+  epsilon_init: 1
+  epsilon_min: 0.05
+  epsilon_decay: 0.99      # FIXED: Agent stops playing randomly around episode 300
+  replay_memory_size: 100000
+  mini_batch_size: 32
+  network_sync_rate: 1500   # FIXED: Gives the network 1500 frames of stability to learn
+  alpha: 0.0003            # FIXED: Slightly lower learning rate prevents model forgetting
+  gamma: 0.99
+  reward_threshold: 1000
